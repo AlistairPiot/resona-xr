@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resona XR · Le pickleball inclusif</title>
+  <meta name="description" content="Resona XR, projet de fin d'études Epitech : jouer au pickleball à armes égales, aveugles, malvoyants et voyants, grâce au son spatialisé. Nous recrutons.">
+  <meta property="og:title" content="Resona XR · Le pickleball inclusif, par le son">
+  <meta property="og:description" content="Jouer à armes égales, aveugles, malvoyants et voyants, grâce au son spatialisé. Projet de fin d'études Epitech : nous recrutons.">
+  <meta property="og:image" content="https://alistairpiot.github.io/resona-xr/banner.png">
+  <meta property="og:url" content="https://alistairpiot.github.io/resona-xr/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+
+  <header class="brand" aria-hidden="true"><span class="pip"></span>RESONA XR</header>
+
+  <main class="deck">
+
+    <!-- 1 · Accroche et problème (A, ~1 min) -->
+    <section class="slide" data-cam="dark" data-mode="dark" data-side="left" data-speaker="A" data-time="~1 min" aria-label="Accroche et problème">
+      <div class="panel hero">
+        <p class="kicker" data-r>Resona XR · Projet de fin d'études Epitech</p>
+        <h1 data-r>Regarder les autres jouer.</h1>
+        <p class="lead" data-r>Sans pouvoir se joindre à eux.</p>
+        <p data-r>Hypothèse de départ : jouer avec des voyants est difficile quand l'information essentielle est visuelle.</p>
+        <p class="team" data-r>PIOT Alistair · BILE Joseph-Marie · VIRENQUE Luka</p>
+      </div>
+      <aside class="notes">Scène simple : une personne aveugle regarde ses amis jouer, sans pouvoir se joindre à eux. Poser le constat (jouer avec des voyants est difficile quand l'information essentielle est visuelle) comme hypothèse de départ, sans chiffres.</aside>
+    </section>
+
+    <!-- 2 · Qui est concerné (B, ~1 min 20) -->
+    <section class="slide" data-cam="overview" data-mode="court" data-side="right" data-speaker="B" data-time="~1 min 20" aria-label="Qui est concerné">
+      <div class="panel wide">
+        <p class="kicker" data-r>Qui est concerné</p>
+        <h2 data-r>Cécité ou déficience visuelle sévère.</h2>
+        <div class="versus">
+          <div class="side" data-r>
+            <h3 class="coral">Aujourd'hui</h3>
+            <p>Les sports adaptés existent, mais ils se jouent entre déficients visuels ou avec des règles aménagées.</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <div class="side key" data-r>
+            <h3 class="mint">Notre idée</h3>
+            <p>Jouer avec des voyants, à armes égales.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">Les personnes en situation de cécité ou de déficience visuelle sévère. Les sports adaptés existent mais se jouent entre déficients visuels ou avec des règles aménagées, d'où l'idée de jouer avec des voyants, à armes égales.</aside>
+    </section>
+
+    <!-- 3 · Notre idée (C, ~1 min 30) -->
+    <section class="slide" data-cam="player" data-mode="audio" data-side="left" data-speaker="C" data-time="~1 min 30" aria-label="Notre idée : Resona XR">
+      <div class="panel xl">
+        <p class="kicker" data-r>Notre idée</p>
+        <h2 data-r>Resona XR : la balle s'entend et se ressent.</h2>
+        <p class="sub" data-r>Un joueur aveugle ou malvoyant perçoit en temps réel où est la balle, face à des joueurs voyants.</p>
+        <ol class="pipeline">
+          <li data-r><span>1</span>Balle équipée d'un capteur</li>
+          <li data-r><span>2</span>Traitement en temps réel</li>
+          <li data-r><span>3</span>Sons et vibrations dans un casque à conduction osseuse, oreilles libres</li>
+          <li data-r><span>4</span>Le joueur sait où est la balle</li>
+        </ol>
+        <p class="callout" data-r>Oreille laissée libre : il entend son environnement. Bénéfice : jouer sans guide, en autonomie.</p>
+        <p class="muted" data-r>XR = eXtended Reality : on étend la perception du joueur, pas ses yeux.</p>
+      </div>
+      <aside class="notes">Le principe en une phrase, puis le schéma : balle équipée d'un capteur → traitement → sons et vibrations dans un casque ouvert → le joueur sait où est la balle. Insister sur l'oreille laissée libre (les personnes aveugles ont besoin d'entendre leur environnement) et sur le bénéfice : jouer sans guide, en autonomie.</aside>
+    </section>
+
+    <!-- 4 · Pourquoi le pickleball (A, ~1 min 20) -->
+    <section class="slide" data-cam="top" data-mode="court" data-side="right" data-speaker="A" data-time="~1 min 20" aria-label="Pourquoi le pickleball">
+      <div class="panel">
+        <p class="kicker" data-r>Sport de référence <span class="tag">Raisons à vérifier</span></p>
+        <h2 data-r>Pourquoi le pickleball ?</h2>
+        <ul class="list" data-r>
+          <li><b>Petit terrain</b> · environ 6 × 13 m</li>
+          <li><b>Règles simples</b></li>
+          <li><b>Très accessible et mixte</b> · souvent en double</li>
+          <li><b>Échanges moins rapides</b> qu'au tennis</li>
+        </ul>
+        <p class="muted" data-r>Hypothèse de travail : le terrain devra confirmer ce choix.</p>
+      </div>
+      <aside class="notes">Petit terrain, règles simples, sport très accessible et mixte (souvent en double), échanges moins rapides qu'au tennis. Présenter ces points comme des raisons à vérifier.</aside>
+    </section>
+
+    <!-- 5 · Défis et faisabilité (B, ~1 min 30) -->
+    <section class="slide" data-cam="audio" data-mode="audio" data-side="right" data-speaker="B" data-time="~1 min 30" aria-label="Défis et faisabilité">
+      <div class="panel xl">
+        <p class="kicker" data-r>Défis et faisabilité</p>
+        <h2 data-r>Trois axes d'étude.</h2>
+        <div class="cards three">
+          <article class="card" data-r><span class="num mint">Technique</span><p>Latence, localisation par le son, capteur dans la balle.</p></article>
+          <article class="card" data-r><span class="num coral">Légal</span><p>Données, qualification éventuelle en dispositif médical.</p></article>
+          <article class="card" data-r><span class="num blue">Économique</span><p>Coût du matériel, acheteurs.</p></article>
+        </div>
+        <p class="callout risk" data-r><b>L'hypothèse la plus risquée.</b> Un joueur peut-il localiser la balle assez vite et précisément par le son et les vibrations ?</p>
+        <svg class="wave" viewBox="0 0 600 60" aria-hidden="true" data-r>
+          <path d="M0 30 Q 25 4 50 30 T 100 30 T 150 30 T 200 30 T 250 30 T 300 30 T 350 30 T 400 30 T 450 30 T 500 30 T 550 30 T 600 30" />
+        </svg>
+      </div>
+      <aside class="notes">Les trois axes de l'étude : technique (latence, localisation par le son, capteur dans la balle), légal (données, qualification éventuelle en dispositif médical), économique (coût du matériel, acheteurs). Terminer par l'hypothèse la plus risquée : un joueur peut-il localiser la balle assez vite et précisément par le son et les vibrations ?</aside>
+    </section>
+
+    <!-- 6 · Prochaines étapes et appel (C, ~1 min 20) -->
+    <section class="slide" data-cam="overview" data-mode="layers" data-side="left" data-speaker="C" data-time="~1 min 20" aria-label="Prochaines étapes et appel">
+      <div class="panel xl">
+        <p class="kicker" data-r>Prochaines étapes</p>
+        <h2 data-r>Passer du cadrage à la preuve.</h2>
+        <div class="cols two">
+          <ul class="ticks todo" data-r>
+            <li>Entretiens avec des personnes concernées et des encadrants</li>
+            <li>Tests d'écoute</li>
+            <li>Critère de pivot si le terrain invalide l'idée</li>
+          </ul>
+          <div class="ask" data-r>
+            <h3 class="mint">Profils recherchés</h3>
+            <ul class="chips">
+              <li>Vision par ordinateur et IA embarquée</li><li>Audio spatial et interaction non visuelle</li><li>Systèmes embarqués et électronique</li>
+            </ul>
+          </div>
+        </div>
+        <p class="callout" data-r>Notre objectif : un sport à armes égales.</p>
+      </div>
+      <aside class="notes">Entretiens avec des personnes concernées et des encadrants, tests d'écoute, critère de pivot si le terrain invalide l'idée. Présenter les trois profils recherchés au Mercato (fiches dans docs/recruitment/job-descriptions). Conclure sur l'objectif : un sport à armes égales.</aside>
+    </section>
+
+    <!-- 7 · Le teaser et rejoindre l'équipe (vitrine) -->
+    <section class="slide" data-cam="player" data-mode="audio" data-side="left" data-speaker="A" data-time="~1 min 15" aria-label="Le teaser et rejoindre l'équipe">
+      <div class="panel wide">
+        <p class="kicker" data-r>Rejoins l'équipe</p>
+        <h2 data-r>Le teaser.</h2>
+        <video class="teaser" data-r src="teaser.mp4" controls preload="metadata" playsinline poster="banner.png"></video>
+        <p data-r>Nous recrutons trois profils pour la Phase 2 : <strong>vision par ordinateur et IA embarquée</strong>, <strong>audio spatial et interaction non visuelle</strong>, <strong>systèmes embarqués et électronique</strong>. Retrouve le projet sur la plateforme d'innovation Epitech.</p>
+      </div>
+      <aside class="notes">Lancer le teaser, puis présenter les trois profils recherchés.</aside>
+    </section>
+
+  </main>
+
+  <aside class="notes-panel" data-notes aria-live="polite" hidden>
+    <p class="who" data-notes-who></p>
+    <p data-notes-text></p>
+  </aside>
+
+  <nav class="hud" aria-label="Navigation de la présentation">
+    <button type="button" class="nav" data-prev aria-label="Slide précédente">‹</button>
+    <div class="dots" data-dots></div>
+    <span class="count" data-counter>1 / 6</span>
+    <button type="button" class="nav" data-next aria-label="Slide suivante">›</button>
+    <span class="hint">← → naviguer · F plein écran · N notes</span>
+  </nav>
+  <div class="progress" aria-hidden="true"><i data-bar></i></div>
+
+  <noscript><p class="noscript">Cette présentation nécessite JavaScript.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
